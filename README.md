@@ -242,4 +242,4 @@ Published online on 7 December 2023; included in Volume 12 (2024). DOI: [10.1109
 
 Research article authors: Muhammad Azeem Aslam, Xu Wei, Nisar Ahmed, Gulshan Saleem, Tuba Amin, and Hui Caixue.
 
-Contributions, suggestions and reproducibility reports are welcome through GitHub issues. Dataset access and use remain subject to the original providers' terms. A software license for the reconstructed code has not been selected; the repository owner should add one before distributing code for reuse.
+Contributions, suggestions and reproducibility reports are welcome through GitHub issues. Dataset access and use remain subject to the original providers' terms.
