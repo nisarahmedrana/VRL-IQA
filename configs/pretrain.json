@@ -1,0 +1,17 @@
+{
+  "stage": "pretrain",
+  "backbone": "nasnetlarge",
+  "image_size": 331,
+  "learning_rate": 0.005,
+  "lr_drop_period": 20,
+  "lr_drop_factor": 0.5,
+  "batch": 16,
+  "epochs": 100,
+  "patience": 3,
+  "max_drop_path": 0.2,
+  "rank_temperature": 0.05,
+  "rotation": 0.02,
+  "translation": 0.03,
+  "shuffle_buffer": 8192,
+  "seed": 42
+}

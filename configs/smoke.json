@@ -1,0 +1,17 @@
+{
+  "stage": "smoke",
+  "backbone": "tiny",
+  "image_size": 32,
+  "learning_rate": 0.0003,
+  "lr_drop_period": 10,
+  "lr_drop_factor": 0.5,
+  "batch": 4,
+  "epochs": 1,
+  "patience": 3,
+  "max_drop_path": 0.0,
+  "rank_temperature": 0.05,
+  "rotation": 0.0,
+  "translation": 0.0,
+  "shuffle_buffer": 8192,
+  "seed": 42
+}

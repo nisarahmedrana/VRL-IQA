@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.pytest_cache/
+data/
+runs/
+outputs/
+*.keras
+*.h5
+*.pth
+*.pt
+.DS_Store

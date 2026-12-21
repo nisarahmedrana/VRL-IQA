@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the original IEEE Access article."
+title: "VRL-IQA: Visual Representation Learning for Image Quality Assessment"
+type: software
+authors:
+  - family-names: Ahmed
+    given-names: Nisar
+version: 1.2.0
+message: "If you use this work, please cite the original IEEE Access article."
+title: "VRL-IQA: Visual Representation Learning for Image Quality Assessment"
+type: software
+authors:
+  - family-names: Aslam
+    given-names: Muhammad Azeem
+  - family-names: Xu
+    given-names: Wei
+  - family-names: Ahmed
+    given-names: Nisar
+  - family-names: Saleem
+    given-names: Gulshan
+  - family-names: Amin
+    given-names: Tuba
+  - family-names: Hui
+    given-names: Caixue
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "VRL-IQA: Visual Representation Learning for Image Quality Assessment"
+  authors:
+    - family-names: Aslam
+      given-names: Muhammad Azeem
+    - family-names: Xu
+      given-names: Wei
+    - family-names: Ahmed
+      given-names: Nisar
+    - family-names: Saleem
+      given-names: Gulshan
+    - family-names: Amin
+      given-names: Tuba
+    - family-names: Hui
+      given-names: Caixue
+  journal: "IEEE Access"
+  volume: 12
+  start: 2458
+  end: 2473
+  year: 2024
+  doi: 10.1109/ACCESS.2023.3340266
+  url: "https://ieeexplore.ieee.org/document/10347227"
